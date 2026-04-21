@@ -187,7 +187,7 @@
 
     <div class="hero">
         <div class="hero-text">
-            <h2>hello this is for DOP-as4 </h2>
+            <h2> bahit was here </h2>
             <p>
                 Welcome to DOP-AS4, a simple blog for coffee lovers. 
                 Here you can read about different coffee drinks, cafe tips,
